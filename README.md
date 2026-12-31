@@ -19,6 +19,37 @@ Pull requests are only accepted for **documentation** and **assets** (images, ic
 
 Issues are welcome for bug reports about the application itself. Feature requests are not being accepted at this time.
 
+## Controls
+ 
+**Timeline**
+ 
+- `Ctrl + E`: toggle razor tool, cut clips
+- Scroll wheel: zoom
+- `Ctrl + Scroll wheel`: move the view
+- `Ctrl + Z` & `Ctrl + Y`: undo and redo respectively
+- `Ctrl + E` & selecting a track: duplicate the track selected
+- `Ctrl + C` & `Ctrl + V`: copy and paste a clip.
+  
+**Knobs and sliders**
+ 
+- Double-click: reset to default
+- Hold `Shift` while dragging: slower, finer adjustment
+- Scroll wheel: very precise adjustment
+
+**Context menus**
+ 
+- Right-click clips, knobs, sliders, or tracks for a context menu
+- Right-click items in the inspector panel to change icons or open the file in Explorer
+
+**Effects**
+ 
+- `F`: show or hide the effects panel
+- To add an effect, select a clip or track, then drag an effect from the inspector into the effects panel
+
+**Layout**
+ 
+- Drag the edge of the inspector panel to resize it
+
 ## Third-party software
 
 see [THIRD-PARTY-LICENSES.txt](THIRD-PARTY-LICENSES.txt) for a detailed list of all third party licenses SimpleDaw uses.
