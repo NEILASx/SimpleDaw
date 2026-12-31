@@ -2,7 +2,9 @@
 
 Copyright © 2026 NEILASc.
 
-I made SimpleDAW to be free software, and I intend for every version released under this license to remain free to use.
+SimpleDAW is free-to-use proprietary software. It is distributed free of charge but is not open source.
+
+I made SimpleDAW to be free of use, and I intend forevery version released under this license to remain free to use.
 
 You do not need to pay me to obtain, install, use, or continue using SimpleDAW.
 
@@ -78,6 +80,8 @@ SimpleDAW uses third-party software, including:
 * **minimp3** - licensed under CC0 1.0.
 * **PocketFFT** - licensed under the BSD 3-Clause License.
 * **sol2** - licensed under the MIT license.
+* **LuaJIT** - licensed under the MIT license.
+* **stb_vorbis** - licensed under the MIT license.
 
 The original licenses and copyright notices for these components are included in `THIRD-PARTY-LICENSES.txt`.
 
